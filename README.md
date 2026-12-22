@@ -7,9 +7,9 @@
 
 ## 📌 Project Overview
 
-An Arduino-based automatic railway crossing gate 
-prototype using two IR sensors and two servo motors 
-to detect a model train and automatically control 
+An Arduino-based automatic railway crossing gate
+prototype using two IR sensors and two servo motors
+to detect a model train and automatically control
 railway gates.
 
 ## ✨ Key Features
@@ -43,35 +43,34 @@ railway gates.
 
 ## ⚙️ Working Principle
 
-1. Initially, both railway gates remain open.
+1. Both railway gates remain open initially.
 2. The first IR sensor detects the approaching train.
-3. Arduino activates both servo motors to close 
-   the railway gates.
+3. Arduino activates both servo motors to close the gates.
 4. The opposite IR sensor detects the passing train.
-5. Once both sensors are clear, the gates automatically 
-   return to their open positions.
+5. Once both sensors are clear, the gates reopen.
 
-[View Working Principle Diagram](./principal/)
+[View Working Principle Diagram](./Automatic%20Railway%20Gate/principal/)
 
 ## 📸 Project Gallery
 
-[View Project Images](./images/)
+[View Project Images](./Automatic%20Railway%20Gate/images/)
 
-## 🎬 Live Demonstration
+## 🎬 Project Demonstration
 
-[Watch Railway Gate Demonstration](./demo/)
+[Watch Demonstration Video](./Automatic%20Railway%20Gate/demo/)
 
 ## 💻 Source Code
 
-[View Arduino Source Code](./Railway_Gate/)
+[View Arduino Source Code](./Automatic%20Railway%20Gate/Railway_Gate/)
 
 ## 🚀 How to Run
 
-1. Connect all components according to the pin configuration.
-2. Open the Arduino program in Arduino IDE.
-3. Select Arduino Uno and the correct COM port.
-4. Upload the program.
-5. Test the prototype using a model train.
+1. Connect components according to the pin configuration.
+2. Open the Arduino sketch in Arduino IDE.
+3. Select Arduino Uno.
+4. Select the correct COM port.
+5. Upload the program.
+6. Test the prototype with a model train.
 
 ## 🧰 Technologies Used
 
@@ -80,14 +79,14 @@ railway gates.
 - Infrared Sensors
 - Servo Motor Control
 - Embedded Systems
-- Automation
+- Robotics and Automation
 
 ## 📚 Learning Outcomes
 
-- Hardware and software integration
-- Sensor interfacing
 - Arduino programming
-- Automatic motor control
+- Sensor interfacing
+- Motor control
+- Hardware and software integration
 - Embedded systems fundamentals
 
 ## 🔮 Future Improvements
@@ -95,13 +94,13 @@ railway gates.
 - Automatic warning buzzer
 - Railway signal lights
 - LCD status display
-- Improved train detection reliability
+- Improved detection reliability
 - IoT-based monitoring
 
 ## ⚠️ Disclaimer
 
-This project is an educational prototype and is not 
-intended for deployment in real railway safety systems.
+This project is an educational prototype and is not
+intended for real railway safety applications.
 
 ## 👨‍💻 Developer
 
